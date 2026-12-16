@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+
+# 本地配置可能包含个人 JDK 路径
+config.json
+code_diff_tool_config.json
+
+# 本地 JDK 和下载缓存
+jdk/
+jdk*/
+*.zip
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 编辑器/IDE
+.vscode/
+.idea/

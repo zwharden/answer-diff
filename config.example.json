@@ -1,0 +1,5 @@
+{
+  "javac_path": "",
+  "receive_port": 8765,
+  "expected_class_name": "Main"
+}

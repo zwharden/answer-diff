@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Demo - 答案对比</title>
+<style>
+  body { font-family: sans-serif; padding: 20px; }
+  .cm-editor { border: 1px solid #ccc; padding: 10px; width: 620px; }
+  .cm-content .cm-line { font-family: monospace; line-height: 20px; }
+  .question-solution-content { border: 1px solid #6a6; margin-top: 20px; padding: 10px; width: 620px; }
+  pre.language-java code.language-java { font-family: monospace; }
+</style>
+</head>
+<body>
+<h3>我的代码</h3>
+<div class="cm-editor">
+  <div class="cm-content">
+    <div class="cm-line">import java.util.Scanner;</div>
+    <div class="cm-line">public class Program {</div>
+    <div class="cm-line"> public static void main(String[] args) {</div>
+    <div class="cm-line">  Scanner sc = new Scanneer(System.in);</div>
+    <div class="cm-line">  int n = sc.nextInt();</div>
+    <div class="cm-line">  System.out.println(n);</div>
+    <div class="cm-line"> }</div>
+    <div class="cm-line">}</div>
+  </div>
+</div>
+
+<div class="question-solution-content">
+  <h3>标准答案</h3>
+  <pre class="language-java"><code class="language-java">import java.util.Scanner;
+public class Program {
+ public static void main(String[] args) {
+  Scanner sc = new Scanner(System.in);
+  int n = sc.nextInt();
+  System.out.println(n);
+ }
+}</code></pre>
+</div>
+
+<p>这是一个用于测试浏览器扩展的本地模拟页面。</p>
+</body>
+</html>
