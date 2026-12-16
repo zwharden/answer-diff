@@ -156,6 +156,8 @@ answer-diff/
 
 ---
 
-## 许可
+## 作者与许可
+
+作者：zwharden
 
 MIT。详见 `LICENSE`。
